@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width">
+
+    <title>Olympic Records</title>
+
+</head>
+
+<body>
+
+    <h1>my dream school timetable</h1>
+
+    
+
+    
+
+    <table border="3">
+
+        <tr>
+
+            <th>morning routine
+            </th>
+
+            <th>dream school features</th>
+
+            <th>subject description</th>
+
+            
+Gold Medals
+        </tr>
+
+        <tr>
+
+            <td>Protect sleep and prep lightly
+            <td>Adaptive, project-based curriculum</td>
+
+            <td>Good habits</td>
+
+            
+
+        </tr>
+
+        <tr>
+
+            <td>Delay the scroll</td>
+
+            <td>Mentors over lecturers</td>
+
+            <td>Complete subject</td>
+
+    
+
+        </tr>
+
+        
+
+            
+
+            
+
+        
+
+        
+
+        <tr>
+
+            <td>Hydrate and get light</td>
+
+            <td>Community and global ties</td>
+
+            <td>Simple subject</td>
+
+            
+
+        </tr>
+
+        <tr>
+
+            <td>Move briefly</td>
+
+            <td>Meaningful feedback</td>
+
+            <td>Target word/character limit</td>
+
+            
+
+        </tr>
+
+    </table>
+
+   
